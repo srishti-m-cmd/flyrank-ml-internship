@@ -1,1 +1,1 @@
-PASTE-YOUR-DEPLOYED-PAPER-URL-HERE
+https://srishti-m-cmd.github.io/flyrank-ml-internship/
